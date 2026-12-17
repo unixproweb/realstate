@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Altura — Private Real Estate</title>
+    <meta name="claude:search" content="A luxury real estate agency website for a fictional brand called Altura, with a cinematic video hero, an editorial property gallery, a filterable property search, destination pages and a full property detail view. Ivory, charcoal and bronze palette with large serif typography, like an architecture magazine. Also known as a property listing site, realtor landing page or luxury homes portfolio." />
+    <meta name="description" content="Altura — exceptional properties in distinctive locations. A more considered way to discover real estate. Demonstration site with illustrative listings." />
+    <meta name="theme-color" content="#1B1A18" />
+    <meta property="og:title" content="Altura — Find your place beyond ordinary" />
+    <meta property="og:description" content="Exceptional properties. Distinctive locations. A more considered way to discover real estate." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./media/hero-poster.jpg" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="preload" as="image" href="./media/hero-poster.jpg" />
+  </head>
+  <body class="bg-charcoal">
+    <div id="root"></div>
+    <noscript>Altura — luxury real estate demonstration site. Please enable JavaScript.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+    <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>new Promise(r=>setTimeout(r,600))).then(()=>document.querySelectorAll('form[data-keep] input,form[data-keep] textarea').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+  </body>
+</html>

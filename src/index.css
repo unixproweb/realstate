@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; scroll-padding-top: 80px; }
+  html.lenis, html.lenis body { height: auto; }
+  .lenis.lenis-smooth { scroll-behavior: auto !important; }
+  .lenis.lenis-stopped { overflow: hidden; }
+  body { @apply bg-paper text-charcoal font-sans; overflow-x: clip; }
+  ::selection { background: #94744F; color: #FAF8F4; }
+  :focus-visible { outline: 1.5px solid #94744F; outline-offset: 3px; }
+  input, select, textarea { font-size: 16px; }
+}
+
+@layer components {
+  .label { @apply text-[11px] uppercase tracking-label font-medium; }
+  .display { @apply font-serif font-light leading-[0.92] tracking-[-0.02em]; }
+  .wrap { @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-14; }
+  .hairline { @apply border-charcoal/15; }
+  .btn { @apply inline-flex items-center gap-3 h-12 px-7 text-[12px] uppercase tracking-label font-medium transition-colors duration-500 ease-lux; }
+  .btn-dark { @apply btn bg-charcoal text-paper hover:bg-bronze; }
+  .btn-light { @apply btn bg-paper text-charcoal hover:bg-sand; }
+  .btn-line { @apply btn border border-current hover:bg-charcoal hover:text-paper hover:border-charcoal; }
+  .field { @apply w-full bg-transparent border-0 border-b border-charcoal/25 py-3 text-[16px] outline-none transition-colors focus:border-bronze placeholder:text-charcoal/40; }
+  .select { @apply field appearance-none pr-8 cursor-pointer bg-no-repeat; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%2394744F' stroke-width='1.2'/%3E%3C/svg%3E"); background-position: right 4px center; }
+  .link-u { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .6s cubic-bezier(.22,1,.36,1); }
+  .link-u:hover, .link-u:focus-visible { background-size: 100% 1px; }
+  .grain::after { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: .06; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+}
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
